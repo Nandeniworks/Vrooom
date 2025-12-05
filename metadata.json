@@ -1,0 +1,7 @@
+{
+  "name": "Vrooom",
+  "description": "A smart ride-hailing application with AI-powered assistance, live tracking, and seamless payments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
